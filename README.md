@@ -24,6 +24,7 @@
 <div align="center">
 
 [![Website](https://img.shields.io/badge/🌐_Portfolio-GauravGaisenn-6366F1?style=for-the-badge)](https://gauravgaisenn.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-GauravGaisenn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gaurav-gaisenn)
 [![GitHub](https://img.shields.io/badge/GitHub-ggaisenn-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ggaisenn)
 [![Instagram](https://img.shields.io/badge/Instagram-gaisenn__talks-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gaisenn_talks/)
 [![YouTube](https://img.shields.io/badge/YouTube-gaisenn_talks-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@gaisenntalks)
@@ -187,13 +188,13 @@ A CLI tool built using Node.js that enables users to launch web links and local 
 ## `ROADMAP`
 
 ```
-
+       | 
+       | 
 2026 ──┼──  [apex_compute]  GEMM execution engine, benchmarking, and validation testing suite
        |    [ggthermalsync] EV thermal physics engine & telemetry pipeline
        |    [ggcli] Custom CLI tool
        │    [ggalloc] Custom memory allocator
        │     First open-source PRs merged
-       │
 ```
 
 ---
